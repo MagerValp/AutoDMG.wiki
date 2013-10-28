@@ -10,4 +10,4 @@
 
 ## Related Projects
 * [AutoDMGUpdateProfiles](https://github.com/MagerValp/AutoDMGUpdateProfiles)
-* [CreateUserPkg](https://github.com/MagerValp/CreateUserPkg)
+* [CreateUserPkg](http://magervalp.github.io/CreateUserPkg/)
