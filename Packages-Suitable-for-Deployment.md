@@ -1,0 +1,1 @@
+This page is a stub, refer to [The Commandments of Packaging](http://www.afp548.com/2010/06/03/the-commandments-of-packaging-in-os-x/) for now.
