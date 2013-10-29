@@ -6,3 +6,6 @@ A: No. Apple's installer does not work across OS versions. If you want to build 
 
 A: You can, but I strongly recommend against it, and AutoDMG will never offer the combo as an update. Download the latest installer from the App Store and use that as the source.
 
+### 3. Q: How do I create a recovery partition?
+
+A: It's already included in the output image. If you're using DeployStudio just add the image to Masters/HFS, there's no need for a separate recovery dmg.
