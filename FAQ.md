@@ -9,3 +9,7 @@ A: You can, but I strongly recommend against it, and AutoDMG will never offer th
 ### 3. Q: How do I create a recovery partition?
 
 A: It's already included in the output image. If you're using DeployStudio just add the image to Masters/HFS, there's no need for a separate recovery dmg.
+
+### 4. Q: How do I avoid including a recovery partition?
+
+A: Apple's installer automatically creates the recovery partition as part of the installation, and there's no option to turn it off. If you really want to you can modify installesdtodmg.sh to create a non-journaled HFS+ sparseimage, which as a side effect causes the recovery partition installation to fail.
