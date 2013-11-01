@@ -1,5 +1,12 @@
 ## Version History
 
+* 1.0
+    * Polished UI.
+    * Better logging.
+    * Fix list of updates being refreshed after profiles updated.
+    * Added warnings for deprecated installers.
+    * Confirm to quit when building.
+    * Added preferences for automatic updates.
 * 0.8
     * Major rewrite of workflow logic.
     * Added log window.
