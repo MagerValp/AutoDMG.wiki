@@ -1,6 +1,6 @@
 ## Help Topics
 * **[Getting Started](wiki/Getting-Started)**
-* [Frequently Asked Questions](wiki/FAQ)
+* **[FAQ](wiki/FAQ)**
 * [How Does AutoDMG Work?](wiki/How-Does-AutoDMG-Work%3F)
 * [Packages Suitable for Deployment](wiki/Packages-Suitable-for-Deployment).
 * [Release Notes](wiki/Release-Notes)
