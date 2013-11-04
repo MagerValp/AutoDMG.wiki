@@ -23,14 +23,37 @@ At the core of AutoDMG is a shell script called [installesdtodmg.sh](https://git
 
 # Application Design
 
+AutoDMG is written in Python with PyObjC, and is developed in Xcode.
+
+
 ## Important Classes
 
-TODO
+There are two core classes in AutoDMG:
+
+### IEDController
+
+This is the controller class for the main window, and is the root of all interaction with the user.
+
+### IEDWorkflow
+
+The workflow is the meat of the application. It's responsible for setting up and executing the steps needed to create an image.
+
 
 ## Helper Processes
 
-TODO
+### installesdtodmg.sh
+
+This script performs the main steps needed to create a deployment image:
+
+1. Create a new read/write sparse disk image.
+2. Install a list of packages, starting with the OS install, with the sparse image as the target.
+3. Convert the sparse disk to a read only compressed image.
+
+### progresswatcher.py
+
+This is a python script that executes the helper processes, captures their output, and sends it back to the main user interface.
+
 
 ## IPC Protocol
 
-TODO
+Upon startup the application creates a unix domain datagram socket, and starts listening for packets. When progresswatcher.py has a message for the UI it encapsulates it in a binary plist and writes it to the socket. The listener decodes it and acts according to the "action" key.
