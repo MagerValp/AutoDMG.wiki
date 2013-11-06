@@ -1,5 +1,9 @@
 ## Version History
 
+* 1.1
+    * Added support for InstallESD.dmg as source from Timothy Sutton.
+    * Better logging during package installs.
+    * Fix packages failing if they were in a folder with non-ascii characters in the name (thanks to Darkomen78).
 * 1.0
     * Polished UI.
     * Better logging.
