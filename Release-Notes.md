@@ -1,13 +1,19 @@
 ## Version History
 
+* 1.2
+    * Bypass hardware check when building with machine specific InstallESDs.
+    * Bypass installation check for packages that are configured to only install on root volumes.
+    * Support aliases to installers and packages being dropped.
+    * Fixed download button behavior (thanks to Scott Blake and Noel B A).
+    * Fixed reordering of additional packages.
 * 1.1
     * Added support for InstallESD.dmg as source from Timothy Sutton.
     * Better logging during package installs.
-    * Fix packages failing if they were in a folder with non-ascii characters in the name (thanks to Darkomen78).
+    * Fixed packages failing if they were in a folder with non-ascii characters in the name (thanks to Darkomen78).
 * 1.0
     * Polished UI.
     * Better logging.
-    * Fix list of updates being refreshed after profiles updated.
+    * Fixed list of updates being refreshed after profiles updated.
     * Added warnings for deprecated installers.
     * Confirm to quit when building.
     * Added preferences for automatic updates.
