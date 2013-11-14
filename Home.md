@@ -12,3 +12,6 @@
 ## Related Projects
 * [AutoDMGUpdateProfiles](https://github.com/MagerValp/AutoDMGUpdateProfiles)
 * [CreateUserPkg](http://magervalp.github.io/CreateUserPkg/)
+
+## External Resources
+* [Mac OS X versions (builds) for computers](http://support.apple.com/kb/ht1159)
