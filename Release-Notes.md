@@ -1,5 +1,10 @@
 ## Version History
 
+* 1.2.1
+    * Allow renamed InstallESD images (but they still have to match `InstallESD*.dmg`).
+    * Fix message regarding deprecated installers on 10.8.
+    * Fix a crash if the user's primary GID doesn't have a corresponding group.
+    * Fix deletion of multiple additional packages.
 * 1.2
     * Bypass hardware check when building with machine specific InstallESDs.
     * Bypass installation check for packages that are configured to only install on root volumes.
