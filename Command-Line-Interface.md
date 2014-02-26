@@ -1,4 +1,4 @@
-# This page describes functionality in an upcoming release of AutoDMG
+# ••• This page describes functionality in an upcoming release of AutoDMG •••
 
 As of version 1.3 AutoDMG has a command-line interface. It's targeted at users who wish to automate builds and exposes some advanced functionality that isn't (yet?) available in the GUI.
 
