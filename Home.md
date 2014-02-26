@@ -9,6 +9,10 @@
 * [Maintaining Update Profiles](wiki/Maintaining-Update-Profiles)
 * [How To Submit a Pull Request](wiki/How-To-Submit-a-Pull-Request)
 
+## Advanced Topics
+* [Command Line Interface](wiki/Command-Line-Interface)
+* [Templates](wiki/Templates)
+
 ## Related Projects
 * [AutoDMGUpdateProfiles](https://github.com/MagerValp/AutoDMGUpdateProfiles)
 * [CreateUserPkg](http://magervalp.github.io/CreateUserPkg/)
