@@ -10,7 +10,7 @@
 * [How To Submit a Pull Request](wiki/How-To-Submit-a-Pull-Request)
 
 ## Advanced Topics
-* [Command Line Interface](wiki/Command-Line-Interface)
+* [Command-Line Interface](wiki/Command-Line-Interface)
 * [Templates](wiki/Templates)
 
 ## Related Projects
