@@ -1,0 +1,55 @@
+# ••• This page describes functionality in an upcoming release of AutoDMG •••
+
+Template files can be used on the [command line](wiki/command-line-interface) and allows you to specify options to be used when building an image. The expected file extension is .adtmpl, but since they're actually [property lists](http://en.wikipedia.org/wiki/Property_list) .plist is also allowed.
+
+# Options
+
+## SourcePath (string)
+
+The path to an OS X installer or InstallESD image.
+
+## OutputPath (string)
+
+Path to where the dmg should be created.
+
+## VolumeName (string)
+
+Installed system volume name.
+
+## ApplyUpdates (boolean)
+
+True means include packages from the update profile (only available if building with the latest point release).
+
+## AdditionalPackages (array of strings)
+
+Paths to additional packages to include when building.
+
+## IncludeTemplates (array of strings)
+
+Paths to templates that will be included, allowing you to nest templates e.g. to share a common set of base packages. Templates are included in order, and later inclusions override options in previously included templates, while the parent template overrides options in its children. Additional packages are appended to the list, while other options are overridden.
+
+# Sample Template
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+    <dict>
+    	<key>SourcePath</key>
+    	<string>/Users/Shared/Sources/Install OS X Mavericks 10.9.2 13C64/Install OS X Mavericks.app</string>
+    	<key>OutputPath</key>
+    	<string>/Users/Shared/BaseImage-10.9.2-13C64.dmg</string>
+    	<key>VolumeName</key>
+    	<string>Macintosh HD</string>
+    	<key>ApplyUpdates</key>
+    	<true/>
+    	<key>AdditionalPackages</key>
+    	<array>
+    		<string>/Users/Shared/CustomPackages/AppleSetupDone.pkg</string>
+    		<string>/Users/Shared/CustomPackages/Absolute Manage LoginWindow/AMLoginWindow-1.7-20131004.pkg</string>
+    	</array>
+    	<key>IncludeTemplates</key>
+    	<array>
+    		<string>BaseSoftware.adtmpl</string>
+    	</array>
+    </dict>
+    </plist>
