@@ -14,6 +14,6 @@ You can start AutoDMG by executing the binary inside the app bundle, and giving 
 
 ## build
 
-The build command is used to build images. It expects either an OS X installer as the first argument, or a [template](wiki/Templates) file. Run `build -h` to see what arguments are supported.
+The build command is used to build images. It expects either an OS X installer as the first argument, or a [template](Templates) file. Run `build -h` to see what arguments are supported.
 
-When a [template](wiki/Templates) is used command-line arguments can be used to override options specified in the template.
+When a [template](Templates) is used command-line arguments can be used to override options specified in the template.
