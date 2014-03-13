@@ -1,5 +1,3 @@
-# ••• This page describes functionality in an upcoming release of AutoDMG •••
-
 Template files can be used on the [command line](command-line-interface) and allows you to specify options to be used when building an image. The expected file extension is .adtmpl, but since they're actually [property lists](http://en.wikipedia.org/wiki/Property_list) .plist is also allowed.
 
 # Options
