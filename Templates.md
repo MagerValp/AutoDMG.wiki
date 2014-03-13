@@ -2,27 +2,27 @@ Template files can be used on the [command line](command-line-interface) and all
 
 # Options
 
-## SourcePath (string)
+## `SourcePath` (string)
 
 The path to an OS X installer or InstallESD image.
 
-## OutputPath (string)
+## `OutputPath` (string)
 
 Path to where the dmg should be created.
 
-## VolumeName (string)
+## `VolumeName` (string)
 
 Installed system volume name.
 
-## ApplyUpdates (boolean)
+## `ApplyUpdates` (boolean)
 
 True means include packages from the update profile (only available if building with the latest point release).
 
-## AdditionalPackages (array of strings)
+## `AdditionalPackages` (array of strings)
 
 Paths to additional packages to include when building.
 
-## IncludeTemplates (array of strings)
+## `IncludeTemplates` (array of strings)
 
 Paths to templates that will be included, allowing you to nest templates e.g. to share a common set of base packages. Templates are included in order, and later inclusions override options in previously included templates, while the parent template overrides options in its children. Additional packages are appended to the list, while other options are overridden.
 
