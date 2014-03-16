@@ -12,11 +12,11 @@ Path to where the dmg should be created.
 
 ## `VolumeName` (string, default="Macintosh HD")
 
-Override system volume name.
+Specify system volume name.
 
 ## `VolumeSize` (integer, default=automatic)
 
-Override system volume size, in GB.
+Specify system volume size, in GB.
 
 ## `ApplyUpdates` (boolean, default=no)
 
