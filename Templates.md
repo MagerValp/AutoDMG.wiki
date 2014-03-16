@@ -10,11 +10,15 @@ The path to an OS X installer or InstallESD image.
 
 Path to where the dmg should be created.
 
-## `VolumeName` (string)
+## `VolumeName` (string, default="Macintosh HD")
 
-Installed system volume name.
+Override system volume name.
 
-## `ApplyUpdates` (boolean)
+## `VolumeSize` (integer, default=automatic)
+
+Override system volume size, in GB.
+
+## `ApplyUpdates` (boolean, default=no)
 
 True means include packages from the update profile (only available if building with the latest point release).
 
