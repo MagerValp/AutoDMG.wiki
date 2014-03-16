@@ -10,7 +10,7 @@ You can start AutoDMG by executing the binary inside the app bundle and giving i
     [...]
 
 
-# A note on `sudo`
+## A note on `sudo`
 
 AutoDMG requires root privileges to execute the OS X installer and will prompt you for your password in order to elevate to root. You can avoid the prompt if you execute AutoDMG with sudo, but be warned that this will execute the whole application as root, not just the image generation. This means that it will store updates in `/var/root/Library/Application Support/AutoDMG`, preferences in `/var/root/Library/Preferences`, and so on. Unless you're putting AutoDMG in a script or automatic build system you should probably avoid running it with sudo. This also has the benefit of sharing preferences, updates, etc with the GUI.
 
