@@ -12,7 +12,7 @@ AutoDMG's requirements are:
 
 # Limitations
 
-It's important to know that while it's in theory possible to include any software package in an image, in practice few packages work if you do, and no effort will be made to support packages with special needs. Out of all the ways you can install packages, including them in an image is the least forgiving, therefore: **less is more**. You should only include the additional packages you absolutely need to have in the image, e.g. your [admin account](http://magervalp.github.io/CreateUserPkg/) and [management agent](http://code.google.com/p/munki/), no more.
+It's important to know that while it's in theory possible to include any software package in an image, in practice few packages work if you do, and no effort will be made to support packages with special needs. Out of all the ways you can install packages, including them in an image is the least forgiving, therefore: **less is more**. You should only include the additional packages you absolutely need to have in the image, e.g. your [admin account](http://magervalp.github.io/CreateUserPkg/) and [management agent](http://code.google.com/p/munki/), no more. If at all possible, install packages in a DeployStudio workflow or with your management agent instead.
 
 # Building an Image
 
