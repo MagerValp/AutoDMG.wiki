@@ -2,6 +2,10 @@ Template files can be used on the [command line](command-line-interface) and all
 
 # Options
 
+## `TemplateFormat` (string)
+
+Currently `1.0`.
+
 ## `SourcePath` (string)
 
 The path to an OS X installer or InstallESD image.
@@ -36,6 +40,8 @@ Paths to templates that will be included, allowing you to nest templates e.g. to
     <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
     <plist version="1.0">
     <dict>
+    	<key>TemplateFormat</key>
+    	<string>1.0</string>
     	<key>SourcePath</key>
     	<string>/Users/Shared/Sources/Install OS X Mavericks 10.9.2 13C64/Install OS X Mavericks.app</string>
     	<key>OutputPath</key>
