@@ -1,7 +1,7 @@
 ## Version History
 
 * 1.3
-    * [Command-Line Interface](Command-Line-Interface)
+    * [Command-line interface](Command-Line-Interface)
     * [Templates](Templates).
     * Image size is calculated from packages in workflow, no 32 GB limit.
 * 1.2.1
