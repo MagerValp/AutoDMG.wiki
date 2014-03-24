@@ -1,5 +1,9 @@
 ## Version History
 
+* 1.3
+    * [Command-Line Interface](Command-Line-Interface)
+    * [Templates](Templates).
+    * Image size is calculated from packages in workflow, no 32 GB limit.
 * 1.2.1
     * Allow renamed InstallESD images (but they still have to match `InstallESD*.dmg`).
     * Fix message regarding deprecated installers on 10.8.
