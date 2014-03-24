@@ -36,20 +36,18 @@ AutoDMG requires root privileges to execute the OS X installer and will prompt y
 
 Makes AutoDMG print more information to stdout.
 
-
 ### -L LEVEL, --log-level LEVEL
 
 Set the log level, where 0 is silent and 7 is debug logging. The default 6.
-
 
 ### -l LOGFILE, --logfile LOGFILE
 
 Save the log to a file. You can also use `-` to redirect the log to stdout.
 
-
 ### -r, --root
 
 Allow running as root. Normally AutoDMG stops you from running as root, see *A note on sudo* above.
+
 
 # Subcommands
 
@@ -61,6 +59,26 @@ You can run each subcommand with `-h` to see what arguments are supported.
 The build command is used to build images. It expects either an OS X installer as the first argument, or a [template](Templates) file.
 
 When a [template](Templates) is used command-line arguments can be used to override options specified in the template.
+
+### -o OUTPUT, --output OUTPUT
+
+Set the DMG output path.
+
+### -i INSTALLER, --installer INSTALLER
+
+Override installer in template.
+
+### -n NAME, --name NAME
+
+Set the volume name of the installed system.
+
+### -u, --updates
+
+Apply software updates.
+
+### -f, --force
+
+Overwrite output image even if it exists.
 
 
 ## `list`
@@ -76,3 +94,7 @@ Download missing software updates to the cache, expects a version and build just
 ## `update`
 
 Download the latest list of software updates.
+
+### -u URL, --url URL
+
+Download update profiles from a custom URL.
