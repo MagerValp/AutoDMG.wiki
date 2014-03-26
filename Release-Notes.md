@@ -1,5 +1,12 @@
 ## Version History
 
+* 1.3.1
+    * 10.7 support.
+    * Fixed a crash if building in CLI without UpdateProfiles.plist in Application Support.
+    * Fixed handling of relative paths in the CLI.
+    * Fixed build failing if the output path pointed to a nonexistent directory.
+    * Fixed building with packages stored on network volumes.
+    * Fixed inaccurate error message when a broken package was added.
 * 1.3
     * [Command-line interface](Command-Line-Interface)
     * [Templates](Templates).
