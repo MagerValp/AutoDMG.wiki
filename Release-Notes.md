@@ -1,5 +1,7 @@
 ## Version History
 
+* 1.3.2
+    * Fixed builds failing on 10.8.5 with updates applied.
 * 1.3.1
     * 10.7 support.
     * Fixed a crash if building in CLI without UpdateProfiles.plist in Application Support.
