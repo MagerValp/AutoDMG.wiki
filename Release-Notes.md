@@ -1,56 +1,68 @@
 ## Version History
 
-* 1.4
-    * Support for using previously generated images as sources.
-    * Drag & drop apps can be added to additional software, and will be copied to /Applications.
-    * Apps and packages can be wrapped in a dmg.
-    * You can now loading and save of templates from the GUI.
-    * The template used to build the image is saved to /var/log inside the image for future reference.
-    * Improved error handling should allow saving of log if the app crashes.
-* 1.3.2
-    * Fixed builds failing on 10.8.5 with updates applied.
-* 1.3.1
-    * 10.7 support.
-    * Fixed a crash if building in CLI without UpdateProfiles.plist in Application Support.
-    * Fixed handling of relative paths in the CLI.
-    * Fixed build failing if the output path pointed to a nonexistent directory.
-    * Fixed building with packages stored on network volumes.
-    * Fixed inaccurate error message when a broken package was added.
-* 1.3
-    * [Command-line interface](Command-Line-Interface)
-    * [Templates](Templates).
-    * Image size is calculated from packages in workflow, no 32 GB limit.
-* 1.2.1
-    * Allow renamed InstallESD images (but they still have to match `InstallESD*.dmg`).
-    * Fix message regarding deprecated installers on 10.8.
-    * Fix a crash if the user's primary GID doesn't have a corresponding group.
-    * Fix deletion of multiple additional packages.
-* 1.2
-    * Bypass hardware check when building with machine specific InstallESDs.
-    * Bypass installation check for packages that are configured to only install on root volumes.
-    * Support aliases to installers and packages being dropped.
-    * Fixed download button behavior (thanks to Scott Blake and Noel B A).
-    * Fixed reordering of additional packages.
-* 1.1
-    * Added support for InstallESD.dmg as source from Timothy Sutton.
-    * Better logging during package installs.
-    * Fixed packages failing if they were in a folder with non-ascii characters in the name (thanks to Darkomen78).
-* 1.0
-    * Polished UI.
-    * Better logging.
-    * Fixed list of updates being refreshed after profiles updated.
-    * Added warnings for deprecated installers.
-    * Confirm to quit when building.
-    * Added preferences for automatic updates.
-* 0.8
-    * Major rewrite of workflow logic.
-    * Added log window.
-    * Fixed update caching.
-    * Fixed cleanup of leftover sockets in /tmp.
-    * Made main window resizable.
-* 0.7
-    * Added software updates.
-* 0.6
-    * New GUI and support for additional package installations.
-* 0.1-0.5.1
-    * Prototypes.
+
+### 1.4
+* Support for using previously generated images as sources.
+* Drag & drop apps can be added to additional software, and will be copied to /Applications.
+* Apps and packages can be wrapped in a dmg.
+* You can now loading and save of templates from the GUI.
+* The template used to build the image is saved to /var/log inside the image for future reference.
+* Improved error handling should allow saving of log if the app crashes.
+
+### 1.3.2 (2014-03-27)
+* Fixed builds failing on 10.8.5 with updates applied.
+
+### 1.3.1 (2014-03-26)
+* 10.7 support.
+* Fixed a crash if building in CLI without UpdateProfiles.plist in Application Support.
+* Fixed handling of relative paths in the CLI.
+* Fixed build failing if the output path pointed to a nonexistent directory.
+* Fixed building with packages stored on network volumes.
+* Fixed inaccurate error message when a broken package was added.
+
+### 1.3 (2014-03-24)
+* [Command-line interface](Command-Line-Interface)
+* [Templates](Templates).
+* Image size is calculated from packages in workflow, no 32 GB limit.
+
+### 1.2.1 (2013-12-17)
+* Allow renamed InstallESD images (but they still have to match `InstallESD*.dmg`).
+* Fix message regarding deprecated installers on 10.8.
+* Fix a crash if the user's primary GID doesn't have a corresponding group.
+* Fix deletion of multiple additional packages.
+
+### 1.2 (2013-11-14)
+* Bypass hardware check when building with machine specific InstallESDs.
+* Bypass installation check for packages that are configured to only install on root volumes.
+* Support aliases to installers and packages being dropped.
+* Fixed download button behavior (thanks to Scott Blake and Noel B A).
+* Fixed reordering of additional packages.
+
+### 1.1 (2013-11-06)
+* Added support for InstallESD.dmg as source from Timothy Sutton.
+* Better logging during package installs.
+* Fixed packages failing if they were in a folder with non-ascii characters in the name (thanks to Darkomen78).
+
+### 1.0 (2013-11-01)
+* Polished UI.
+* Better logging.
+* Fixed list of updates being refreshed after profiles updated.
+* Added warnings for deprecated installers.
+* Confirm to quit when building.
+* Added preferences for automatic updates.
+
+### 0.8 (2013-10-29)
+* Major rewrite of workflow logic.
+* Added log window.
+* Fixed update caching.
+* Fixed cleanup of leftover sockets in /tmp.
+* Made main window resizable.
+
+### 0.7 (2013-10-24)
+* Added software updates.
+
+### 0.6 (2013-10-22)
+* New GUI and support for additional package installations.
+
+### 0.1-0.5.1
+* Prototypes.
