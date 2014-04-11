@@ -42,7 +42,7 @@ Set the log level, where 0 is silent and 7 is debug logging. The default 6.
 
 ### -l LOGFILE, --logfile LOGFILE
 
-Save the log to a file. You can also use `-` to redirect the log to stdout.
+Save the log to a file. You can also use `--logfile -` to redirect the log to stdout.
 
 ### -r, --root
 
@@ -76,6 +76,10 @@ Set the volume name of the installed system.
 
 Apply software updates.
 
+### -U, --download-updates
+
+Download uncached updates before starting the build.
+
 ### -f, --force
 
 Overwrite output image even if it exists.
@@ -88,7 +92,7 @@ List the available software updates from Apple given a version and build such as
 
 ## `download`
 
-Download missing software updates to the cache, expects a version and build just like list.
+Download missing software updates to the cache, expects a version and build such as `10.9.2 13C64`.
 
 
 ## `update`
@@ -98,3 +102,19 @@ Download the latest list of software updates.
 ### -u URL, --url URL
 
 Download update profiles from a custom URL.
+
+
+# Examples
+
+`/Applications/AutoDMG.app/Contents/MacOS/AutoDMG update`
+
+Fetch the latest update profile.
+
+`/Applications/AutoDMG.app/Contents/MacOS/AutoDMG download 10.9.2 13C64`
+
+Download any uncached updates for 10.9.2.
+
+    /Applications/AutoDMG.app/Contents/MacOS/AutoDMG --log-level 7 --logfile - \
+        build --download-updates --installer /Applications/Install\ OS\ X\ Mavericks.app MySite.adtmpl
+
+Build image using the MySite template, override the installer source, download any uncached updates, and dump the full debug log to stdout.
