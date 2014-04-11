@@ -1,5 +1,12 @@
 ## Version History
 
+* 1.4
+    * Support for using previously generated images as sources.
+    * Drag & drop apps can be added to additional software, and will be copied to /Applications.
+    * Apps and packages can be wrapped in a dmg.
+    * You can now loading and save of templates from the GUI.
+    * The template used to build the image is saved to /var/log inside the image for future reference.
+    * Improved error handling should allow saving of log if the app crashes.
 * 1.3.2
     * Fixed builds failing on 10.8.5 with updates applied.
 * 1.3.1
