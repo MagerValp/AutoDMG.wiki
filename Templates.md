@@ -1,4 +1,6 @@
-Template files can be used on the [command line](command-line-interface) and allows you to specify options to be used when building an image. The expected file extension is .adtmpl, but since they're actually [property lists](http://en.wikipedia.org/wiki/Property_list) .plist is also allowed.
+Templates are used to save and load the current build configuration.
+
+Template files can also be used on the [command line](command-line-interface) and allows you to specify several advanced options to be used when building an image. The expected file extension is .adtmpl, but since they're actually [property lists](http://en.wikipedia.org/wiki/Property_list) .plist is also allowed.
 
 # Options
 
