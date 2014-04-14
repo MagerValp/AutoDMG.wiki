@@ -3,6 +3,7 @@
 
 ### 1.4
 * Support for using previously generated images as sources.
+* Added Advanced Options window for setting volume name and size.
 * Drag & drop apps can be added to additional software, and will be copied to /Applications.
 * Apps and packages can be wrapped in a dmg.
 * You can now loading and save of templates from the GUI.
