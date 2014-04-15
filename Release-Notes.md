@@ -3,12 +3,12 @@
 
 ### 1.4
 * Support for using previously generated images as sources.
-* Added Advanced Options window for setting volume name and size.
+* Added Advanced Options window for setting the volume's name and size.
 * Drag & drop apps can be added to additional software, and will be copied to /Applications.
 * Apps and packages can be wrapped in a dmg.
 * You can now load and save of templates from the GUI.
 * The template used to build the image is saved to /var/log inside the image for future reference.
-* Improved error handling should allow saving of log if the app crashes.
+* Improved error handling should allow saving of the log if the app crashes.
 
 ### 1.3.2 (2014-03-27)
 * Fixed builds failing on 10.8.5 with updates applied.
