@@ -6,7 +6,7 @@
 * Added Advanced Options window for setting volume name and size.
 * Drag & drop apps can be added to additional software, and will be copied to /Applications.
 * Apps and packages can be wrapped in a dmg.
-* You can now loading and save of templates from the GUI.
+* You can now load and save of templates from the GUI.
 * The template used to build the image is saved to /var/log inside the image for future reference.
 * Improved error handling should allow saving of log if the app crashes.
 
