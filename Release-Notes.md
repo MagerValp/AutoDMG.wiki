@@ -1,7 +1,7 @@
 ## Version History
 
 
-### 1.4
+### 1.4 (2014-04-15)
 * Support for using previously generated images as sources.
 * Added Advanced Options window for setting the volume's name and size.
 * Drag & drop apps can be added to additional software, and will be copied to /Applications.
