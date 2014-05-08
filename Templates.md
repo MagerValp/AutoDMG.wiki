@@ -36,6 +36,8 @@ Paths to additional packages to include when building.
 
 Paths to templates that will be included, allowing you to nest templates e.g. to share a common set of base packages. Templates are included in order, and later inclusions override options in previously included templates, while the parent template overrides options in its children. Additional packages are appended to the list, while other options are overridden.
 
+When a template file includes both IncludeTemplates and AdditionalPackages keys, the items within the IncludeTemplates will be installed first, followed by the AdditionalPackages.
+
 # Sample Template
 
     <?xml version="1.0" encoding="UTF-8"?>
