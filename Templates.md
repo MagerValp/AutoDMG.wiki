@@ -14,11 +14,11 @@ The path to an OS X installer or InstallESD image.
 
 ## `OutputPath` (string)
 
-Path to where the dmg should be created.
+Path to where the dmg should be created. Can use [variables](#variables).
 
 ## `VolumeName` (string, default="Macintosh HD")
 
-Specify system volume name.
+Specify system volume name. Can use [variables](#variables).
 
 ## `VolumeSize` (integer, default=automatic)
 
@@ -38,6 +38,19 @@ Paths to templates that will be included, allowing you to nest templates e.g. to
 
 When a template file includes both IncludeTemplates and AdditionalPackages keys, the items within the IncludeTemplates will be installed first, followed by the AdditionalPackages.
 
+# Variables
+
+The following variables are available for use in OutputPath and VolumeName:
+
+Variable      | Value
+------------- | --------
+`%OSNAME%`    | Mac OS X
+`%OSVERSION%` | 10.9.3
+`%OSBUILD%`   | 13D65
+`%DATE%`      | 140515
+`%TIME%`      | 100823
+
+
 # Sample Template
 
     <?xml version="1.0" encoding="UTF-8"?>
@@ -47,9 +60,9 @@ When a template file includes both IncludeTemplates and AdditionalPackages keys,
     	<key>TemplateFormat</key>
     	<string>1.0</string>
     	<key>SourcePath</key>
-    	<string>/Users/Shared/Sources/Install OS X Mavericks 10.9.2 13C64/Install OS X Mavericks.app</string>
+    	<string>/Users/Shared/Sources/Install OS X Mavericks 10.9.3 13D65/Install OS X Mavericks.app</string>
     	<key>OutputPath</key>
-    	<string>/Users/Shared/BaseImage-10.9.2-13C64.dmg</string>
+    	<string>/Users/Shared/BaseImage-%OSVERSION%-%OSBUILD%.hfs.dmg</string>
     	<key>VolumeName</key>
     	<string>Macintosh HD</string>
     	<key>ApplyUpdates</key>
