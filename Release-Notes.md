@@ -1,6 +1,10 @@
 ## Version History
 
 
+### 1.4.1 (2014-05-15)
+* Added support for [variables](Templates#variables) in templates (CLI only).
+* Fixed a crash when trying to mount certain dmgs.
+
 ### 1.4 (2014-04-15)
 * Support for using previously generated images as sources.
 * Added Advanced Options window for setting the volume's name and size.
