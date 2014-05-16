@@ -13,6 +13,7 @@
 * [Command-Line Interface](wiki/Command-Line-Interface)
 * [Templates](wiki/Templates)
 * [Updating Images](wiki/Updating-Images)
+* [Maintaining Custom Update Profiles](wiki/Maintaining-Custom-Update-Profiles)
 
 ## Related Projects
 * [AutoDMGUpdateProfiles](https://github.com/MagerValp/AutoDMGUpdateProfiles)
