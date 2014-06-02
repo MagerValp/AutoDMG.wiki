@@ -1,6 +1,9 @@
 ## Version History
 
 
+### 1.4.2 (2014-06-02)
+* Log is automatically written to ~/Library/Logs/AutoDMG.
+
 ### 1.4.1 (2014-05-15)
 * Added support for [variables](Templates#variables) in templates (CLI only).
 * Fixed a crash when trying to mount certain dmgs.
