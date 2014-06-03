@@ -1,6 +1,10 @@
 ## Version History
 
 
+### 1.4.3 (2014-06-03)
+* Fix download button when checking for AutoDMG updates.
+* Updated URL for update profiles.
+
 ### 1.4.2 (2014-06-02)
 * Log is automatically written to ~/Library/Logs/AutoDMG.
 
