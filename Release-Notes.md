@@ -3,7 +3,7 @@
 
 ### 1.4.4 (2014-08-20)
 * Fix crash with unicode chars in group name.
-* Better error handling when additional packages move and downloads fail.
+* Better error handling when downloads fail or additional packages are moved.
 * Verify passwords in CLI to avoid failed builds.
 
 ### 1.4.3 (2014-06-03)
