@@ -2,7 +2,7 @@
 
 
 ### 1.4.4 (2014-08-20)
-* Fix crash with unicode chars in group name.
+* Fixed crash when user has unicode characters in primary group name.
 * Better error handling when downloads fail or additional packages are moved.
 * Verify passwords in CLI to avoid failed builds.
 
