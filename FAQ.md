@@ -12,7 +12,7 @@ It's already included in the output image. If you're using DeployStudio just add
 
 ### 4. How do I avoid including a recovery partition?
 
-Apple's installer automatically creates the recovery partition as part of the installation, and there's no option to turn it off. If you really want to you can modify installesdtodmg.sh to create a non-journaled HFS+ sparseimage, which as a side effect causes the recovery partition installation to fail. Note that this may also cause AutoDMG to fail in some scenarios, for example when running on 10.7.
+Apple's installer automatically creates the recovery partition as part of the installation, and there's no option to turn it off. If you really want to you can modify installesdtodmg.sh to create a non-journaled HFS+ sparseimage, which as a side effect causes the recovery partition installation to fail. This is unsupported and may cause AutoDMG to fail in some scenarios, for example when running on 10.7.
 
 ### 5. What happens when an installer is deprecated?
 
