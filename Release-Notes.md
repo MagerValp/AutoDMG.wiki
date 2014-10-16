@@ -1,9 +1,9 @@
 ## Version History
 
 
-### 1.5 (2014-10-??)
-* 10.10 support.
-* 10.7 is no longer supported, use 1.4.4 to build 10.7 images.
+### 1.5 (2014-10-16)
+* Added 10.10 support.
+* Removed 10.7 support.
 
 ### 1.4.4 (2014-08-20)
 * Fixed crash when user has unicode characters in primary group name.
