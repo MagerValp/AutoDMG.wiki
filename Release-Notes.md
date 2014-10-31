@@ -1,6 +1,9 @@
 ## Version History
 
 
+### 1.5.1 (2014-10-31)
+* Fixed crash on startup when ~/Library/Logs has wrong permissions.
+
 ### 1.5 (2014-10-16)
 * Added 10.10 support.
 * Removed 10.7 support.
