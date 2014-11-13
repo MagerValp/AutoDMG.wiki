@@ -1,6 +1,9 @@
 ## Version History
 
 
+### 1.5.2 (2014-11-13)
+* Fixed Setup Assistant country/language selection on 10.10.
+
 ### 1.5.1 (2014-10-31)
 * Fixed crash on startup when ~/Library/Logs has wrong permissions.
 
