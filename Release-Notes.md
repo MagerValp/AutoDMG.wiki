@@ -1,6 +1,9 @@
 ## Version History
 
 
+### 1.5.3 (TBA)
+* Fixed error message when log file couldn't be opened.
+
 ### 1.5.2 (2014-11-13)
 * Fixed Setup Assistant country/language selection on 10.10.
 
