@@ -2,6 +2,8 @@
 
 
 ### 1.5.3 (TBA)
+* Include custom volume name when saving a template from the GUI.
+* Fixed resolving of certain aliases on 10.10.
 * Fixed error message when log file couldn't be opened.
 
 ### 1.5.2 (2014-11-13)
