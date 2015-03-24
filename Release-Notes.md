@@ -1,10 +1,11 @@
 ## Version History
 
 
-### 1.5.3 (TBA)
+### 1.5.3 (2015-03-24)
 * Include custom volume name when saving a template from the GUI.
 * Fixed resolving of certain aliases on 10.10.
 * Fixed error message when log file couldn't be opened.
+* Fixed building when a mobile account is roaming.
 
 ### 1.5.2 (2014-11-13)
 * Fixed Setup Assistant country/language selection on 10.10.
