@@ -17,3 +17,7 @@ Apple's installer automatically creates the recovery partition as part of the in
 ### 5. What happens when an installer is deprecated?
 
 Installers are deprecated when Apple releases a newer version in the App store. Since combo updates are not supported you are expected to build using the latest installer. You can still build an image using a deprecated installer, but you have to add updates manually as additional packages.
+
+### 6. Do I need to scan the image for restore?
+
+No, AutoDMG scans the image for restore when building images.
