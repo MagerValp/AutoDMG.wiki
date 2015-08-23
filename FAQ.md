@@ -16,8 +16,12 @@ Apple's installer automatically creates the recovery partition as part of the in
 
 ### 5. What happens when an installer is deprecated?
 
-Installers are deprecated when Apple releases a newer version in the App store. Since combo updates are not supported you are expected to build using the latest installer. You can still build an image using a deprecated installer, but you have to add updates manually as additional packages.
+Installers are deprecated when Apple releases a newer version in the App store. Since combo updates are not supported you are expected to build using the latest installer. You can still build an image using a deprecated installer, but you have to add updates manually as additional packages, or with [the process outlined here to stay behind](https://github.com/MagerValp/AutoDMG/wiki/Maintaining-Custom-Update-Profiles#staying-behind).
 
 ### 6. Do I need to scan the image for restore?
 
 No, AutoDMG scans the image for restore when building images.
+
+### 7. Can I include drag & drop apps in additional software?
+
+Yes, if your intention is for AutoDMG to copy the app to /Applications. The app (or any package) can be wrapped in a DMG, but zip is not supported.
