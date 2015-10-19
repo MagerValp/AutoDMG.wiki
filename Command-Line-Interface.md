@@ -72,6 +72,10 @@ Override installer in template.
 
 Set the volume name of the installed system.
 
+### -s SIZE, --size SIZE
+
+Specify system volume size, in GB.
+
 ### -u, --updates
 
 Apply software updates.
