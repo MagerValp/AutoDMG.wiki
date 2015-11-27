@@ -1,6 +1,14 @@
 ## Version History
 
 
+### 1.5.4 (2015-11-27)
+* Added `⌘B` keyboard shortcut to build (thanks @zuhl).
+* Added -s/--size option to CLI (thanks @timsutton).
+* Fixed error handling of bad Additional Packages paths.
+* Display confirmation dialog when updating profiles.
+* Disable profile update checking while images build.
+* Fixed handling of large error messages from build script.
+
 ### 1.5.3 (2015-03-24)
 * Include custom volume name when saving a template from the GUI.
 * Fixed resolving of certain aliases on 10.10.
