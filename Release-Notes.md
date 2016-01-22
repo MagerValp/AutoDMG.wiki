@@ -1,6 +1,6 @@
 ## Version History
 
-### 1.5.5 (2015-01-22)
+### 1.5.5 (2016-01-22)
 * Respect `TMPDIR` when building images on 10.9+.
 * Avoid spurious error messages on program exit.
 * Fixed handling of packages where size can't be calculated.
