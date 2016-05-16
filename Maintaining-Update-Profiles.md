@@ -1,3 +1,3 @@
 In order to offer updates when building an image, AutoDMG keeps a list of update profiles in a file called [UpdateProfiles.plist](https://github.com/MagerValp/AutoDMG/blob/master/AutoDMG/UpdateProfiles.plist). It contains a list of current software updates and maps them to known OS builds. There are some tools available for creating the plist in [AutoDMGUpdateProfiles](https://github.com/MagerValp/AutoDMGUpdateProfiles), but it's still a mostly manual process.
 
-For now [pull requests](How-To-Submit-a-Pull-Request) are welcome, and please join us in [##osx-server](http://webchat.freenode.net/?channels=##osx-server) if you're interested in helping.
+For now [pull requests](How-To-Submit-a-Pull-Request) are welcome, and please join us in the [MacAdmins Slack](https://macadmins.herokuapp.com) #autodmg channel or [##osx-server](http://webchat.freenode.net/?channels=##osx-server) IRC if you're interested in helping.
