@@ -1,5 +1,15 @@
 ## Version History
 
+### 1.6 (in beta)
+* Added 10.12 support.
+* Removed 10.8 support.
+* AutoDMG will not try to remount already mounted images, fixing 10.12 installer.
+* Added advanced option to skip asr imagescan (thanks @timsutton).
+* AutoDMG will not relaunch on login (thanks @nmcspadden).
+* Fixed volume size setting not being saved to templates (thanks @timsutton).
+* Fixed handling of relative package paths on the command line (thanks @timsutton).
+* Fixed usage of base image as source on the command line (thanks @timsutton).
+
 ### 1.5.5 (2016-01-22)
 * Respect `TMPDIR` when building images on 10.9+.
 * Avoid occasional error messages on program exit.
