@@ -6,7 +6,7 @@ AutoDMG is a tool that lets you create OS X images for deployment, born out of t
 
 AutoDMG's requirements are:
 
-* OS X 10.8 or newer.
+* OS X 10.9 or newer.
 * An OS X installer from the App Store, e.g. "Install OS X Yosemite.app".
 * Additional packages need to be [suitable for deployment](Packages Suitable for Deployment).
 
