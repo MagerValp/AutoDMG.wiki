@@ -1,6 +1,11 @@
 ## Version History
 
-### 1.6 (in beta)
+### 1.7 (2016-12-01)
+* Rewrote launch code for the privileged task that runs the OS installer.
+* Fixed beachballing during finalize task.
+* Fixed language detection for Setup Assistant on 10.12.
+
+### 1.6 (2016-09-19)
 * Added 10.12 support.
 * Removed 10.8 support.
 * AutoDMG will not try to remount already mounted images, fixing 10.12 installer.
