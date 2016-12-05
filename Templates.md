@@ -38,7 +38,7 @@ Paths to templates that will be included, allowing you to nest templates e.g. to
 
 When a template file includes both IncludeTemplates and AdditionalPackages keys, the items within the IncludeTemplates will be installed first, followed by the AdditionalPackages.
 
-If you're using relative paths, make sure they point to where you expect them to. They are relative to the current working directory when AutoDMG runs.
+If you're using relative paths, make sure they point to where you expect them to. They are relative to the current working directory when AutoDMG runs. This is useful if you're working on the command line, but if you use templates in the GUI it's probably safest to use absolute paths.
 
 # Variables
 
