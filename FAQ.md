@@ -25,3 +25,11 @@ No, AutoDMG scans the image for restore when building images.
 ### 7. Can I include drag & drop apps in additional software?
 
 Yes, if your intention is for AutoDMG to copy the app to /Applications. The app (or any package) can be wrapped in a DMG, but zip is not supported.
+
+### 8. AutoDMG complains that I don't have enough space, even though I'm saving to a large external drive.
+
+AutoDMG builds a temporary, writeable disk image in the system temp folder before it converts it to the final read only disk image in the location you specified. You can tell AutoDMG to use a different folder by launching it from the Terminal with the `$TMPDIR` variable set:
+
+    $ mkdir -p /path/to/big/drive/tmp
+    $ chmod 01777 /path/to/big/drive/tmp
+    $ TMPDIR=/path/to/big/drive/tmp /Applications/AutoDMG/Contents/MacOS/AutoDMG
