@@ -28,8 +28,10 @@ Yes, if your intention is for AutoDMG to copy the app to /Applications. The app 
 
 ### 8. AutoDMG complains that I don't have enough space, even though I'm saving to a large external drive.
 
-AutoDMG builds a temporary, writeable disk image in the system temp folder before it converts it to the final read only disk image in the location you specified. You can tell AutoDMG to use a different folder by launching it from the Terminal with the `$TMPDIR` variable set:
+AutoDMG builds a temporary, writeable disk image in the system temp folder before it converts it to the final read only disk image in the location you specified. You can tell AutoDMG to use a different folder by launching it from the Terminal with the `TMPDIR` variable set (**with a trailing slash**):
 
     $ mkdir -p /path/to/big/drive/tmp
     $ chmod 01777 /path/to/big/drive/tmp
-    $ TMPDIR=/path/to/big/drive/tmp /Applications/AutoDMG/Contents/MacOS/AutoDMG
+    $ TMPDIR=/path/to/big/drive/tmp/ /Applications/AutoDMG/Contents/MacOS/AutoDMG
+
+**Please note the trailing slash** when setting the `TMPDIR`!
