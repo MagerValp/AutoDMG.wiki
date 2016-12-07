@@ -3,6 +3,7 @@
 ### 1.7.1 (in development)
 * Now displays the current OS name and placeholder icon.
 * New menu item to select an installer, `⌘I`. `⌘⌥I` will pick the first installer it finds in `/Applications`.
+* Log window wraps long lines and shows colorful warnings.
 * Respect `TMPDIR` when running CLI builds without `sudo`.
 * Better error handling when ejecting the temporary build image.
 
