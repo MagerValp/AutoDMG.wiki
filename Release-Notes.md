@@ -1,10 +1,10 @@
 ## Version History
 
 ### 1.7.1 (in development)
-* Now displays the correct OS name and placeholder icon.
+* Now displays the current OS name and placeholder icon.
 * New menu item to select an installer, `⌘I`. `⌘⌥I` will pick the first installer it finds in `/Applications`.
-* Better `TMPDIR` handling for CLI builds.
-* Better error handling when ejecting the temporary system image during build.
+* Respect `TMPDIR` when running CLI builds without `sudo`.
+* Better error handling when ejecting the temporary build image.
 
 ### 1.7 (2016-12-01)
 * Rewrote launch code for the privileged task that runs the OS installer.
