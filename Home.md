@@ -21,4 +21,4 @@
 
 ## External Resources
 * [macOS versions and builds included with Mac computers](http://support.apple.com/kb/ht1159)
-* [Downloading installers for specific models](http://derflounder.wordpress.com/2012/06/26/downloading-lion-os-installers-for-your-specific-mac-model/)
+* [Downloading forked builds for specific Mac models](http://derflounder.wordpress.com/2012/06/26/downloading-lion-os-installers-for-your-specific-mac-model/)
