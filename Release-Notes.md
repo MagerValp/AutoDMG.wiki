@@ -1,6 +1,6 @@
 ## Version History
 
-### 1.7.1 (in beta)
+### 1.7.1 (2016-12-08)
 * Now displays the current OS name and placeholder icon.
 * New menu item to select an installer, `⌘I`. `⌘⌥I` will pick the first installer it finds in `/Applications`.
 * Log window wraps long lines and shows colorful warnings.
