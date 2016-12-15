@@ -1,5 +1,11 @@
 ## Version History
 
+### 1.7.2 (in development)
+* Display warning if Apple has stopped updating the current OS.
+* Only update the profile if the current OS is supported.
+* Handle already mounted `InstallESD.dmg` if installer app was moved afterwards.
+* Abort the build if disk image creation fails.
+
 ### 1.7.1 (2016-12-08)
 * Now displays the current OS name and placeholder icon.
 * New menu item to select an installer, `⌘I`. `⌘⌥I` will pick the first installer it finds in `/Applications`.
