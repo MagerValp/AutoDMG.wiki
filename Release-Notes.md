@@ -8,7 +8,7 @@
 * Print warning in log when build number changes during install.
 
 ### 1.7.2 (2016-12-19)
-* Pulled due to a crash on startup for some users, grab 1.7.3 instead.
+* Pulled due to a crash on startup for some users, use 1.7.3 instead.
 
 ### 1.7.1 (2016-12-08)
 * Now displays the current OS name and placeholder icon.
