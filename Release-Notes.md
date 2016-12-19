@@ -1,8 +1,8 @@
 ## Version History
 
-### 1.7.2 (in development)
-* Display warning if Apple has stopped updating the current OS.
-* Only update the profile if the current OS is supported.
+### 1.7.2 (2016-12-19)
+* Display warning if Apple has stopped updating the target OS.
+* Only update the profile if the running OS is supported.
 * Handle already mounted `InstallESD.dmg` if installer app was moved afterwards.
 * Abort the build if disk image creation fails.
 
