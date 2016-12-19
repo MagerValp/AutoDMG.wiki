@@ -5,6 +5,7 @@
 * Only update the profile if the running OS is supported.
 * Handle already mounted `InstallESD.dmg` if installer app was moved afterwards.
 * Abort the build if disk image creation fails.
+* Print warning in log when build number changes during install.
 
 ### 1.7.1 (2016-12-08)
 * Now displays the current OS name and placeholder icon.
