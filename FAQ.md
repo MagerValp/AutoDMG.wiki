@@ -32,6 +32,6 @@ AutoDMG builds a temporary, writeable disk image in the system temp folder befor
 
     $ mkdir -p /path/to/big/drive/tmp
     $ chmod 01777 /path/to/big/drive/tmp
-    $ TMPDIR=/path/to/big/drive/tmp/ /Applications/AutoDMG/Contents/MacOS/AutoDMG
+    $ TMPDIR=/path/to/big/drive/tmp/ /Applications/AutoDMG.app/Contents/MacOS/AutoDMG
 
 **Please note the trailing slash** when setting the `TMPDIR`!
