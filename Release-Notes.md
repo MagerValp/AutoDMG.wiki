@@ -1,5 +1,10 @@
 ## Version History
 
+### 1.7.4 (in development)
+
+* Fixed crash when CLI build can't eject image.
+* Fixed Unicode handling of paths for additional packages.
+
 ### 1.7.3 (2016-12-19)
 * Display warning if Apple has stopped updating the target OS.
 * Only update the profile if the running OS is supported.
