@@ -110,15 +110,16 @@ Download update profiles from a custom URL.
 
 # Examples
 
+Fetch the latest update profile (as the logged-in user, see "A note on `sudo`", above):
+
 `/Applications/AutoDMG.app/Contents/MacOS/AutoDMG update`
 
-Fetch the latest update profile.
+Download any uncached updates for a specific build of 10.12.4:
 
-`/Applications/AutoDMG.app/Contents/MacOS/AutoDMG download 10.9.2 13C64`
+`/Applications/AutoDMG.app/Contents/MacOS/AutoDMG download 10.12.4 16E195`
 
-Download any uncached updates for 10.9.2.
-
+Dump the full debug log to stdout, download any uncached updates, override the installer source, and build an image using the MySite template:
+```sh
     /Applications/AutoDMG.app/Contents/MacOS/AutoDMG --log-level 7 --logfile - \
         build --download-updates --installer /Applications/Install\ OS\ X\ Mavericks.app MySite.adtmpl
-
-Build image using the MySite template, override the installer source, download any uncached updates, and dump the full debug log to stdout.
+```
