@@ -1,9 +1,10 @@
 ## Version History
 
-### 1.7.4 (in development)
+### 1.8 (in development)
 
 * Fixed crash when CLI build can't eject image.
 * Fixed Unicode handling of paths for additional packages.
+* Slightly improved app launch time.
 
 ### 1.7.3 (2016-12-19)
 * Display warning if Apple has stopped updating the target OS.
