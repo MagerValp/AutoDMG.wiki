@@ -2,7 +2,10 @@
 
 ### 1.8 (in development)
 
+* Added 10.13 and APFS support.
+* Removed 10.9 support.
 * Fixed crash when CLI build can't eject image.
+* Fixed crash when unchecking updates without a source.
 * Fixed Unicode handling of paths for additional packages.
 * Slightly improved app launch time.
 
