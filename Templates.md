@@ -6,7 +6,7 @@ Template files can also be used on the [command line](command-line-interface) an
 
 ## `TemplateFormat` (string)
 
-Currently `1.0`.
+Currently `1.1`.
 
 ## `SourcePath` (string)
 
@@ -16,7 +16,7 @@ The path to an OS X installer or InstallESD image.
 
 Path to where the dmg should be created. Can use [variables](#variables).
 
-## `VolumeName` (string, default="Macintosh HD")
+## `VolumeName` (string, default=`Macintosh HD`)
 
 Specify system volume name. Can use [variables](#variables).
 
@@ -39,6 +39,14 @@ Paths to templates that will be included, allowing you to nest templates e.g. to
 When a template file includes both IncludeTemplates and AdditionalPackages keys, the items within the IncludeTemplates will be installed first, followed by the AdditionalPackages.
 
 If you're using relative paths, make sure they point to where you expect them to. They are relative to the current working directory when AutoDMG runs. This is useful if you're working on the command line, but if you use templates in the GUI it's probably safest to use absolute paths.
+
+## FinalizeAsrImagescan (boolean, default=yes)
+
+Controls whether `asr imagescan` should be run on the image.
+
+## Filesystem (string, default=`apfs`)
+
+The filesystem to use for 10.13+ images, `apfs` or `hfs`.
 
 # Variables
 
