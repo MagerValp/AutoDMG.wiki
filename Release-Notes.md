@@ -3,6 +3,7 @@
 ### 1.8 (in development)
 
 * Added 10.13 and APFS support.
+* Added APFS/HFS+ selection to the Advanced Options window.
 * Added `-F`/`--filesystem` option to CLI.
 * Added `Filesystem` option to templates.
 * Removed 10.9 support.
