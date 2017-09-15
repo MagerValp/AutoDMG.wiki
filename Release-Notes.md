@@ -3,6 +3,8 @@
 ### 1.8 (in development)
 
 * Added 10.13 and APFS support.
+* Added `-F`/`--filesystem` option to CLI.
+* Added `Filesystem` option to templates.
 * Removed 10.9 support.
 * Fixed crash when CLI build can't eject image.
 * Fixed crash when unchecking updates without a source.
@@ -83,7 +85,7 @@
 * Log is automatically written to ~/Library/Logs/AutoDMG.
 
 ### 1.4.1 (2014-05-15)
-* Added support for [variables](Templates#variables) in templates (CLI only).
+* Added support for `variables` in templates (CLI only).
 * Fixed a crash when trying to mount certain dmgs.
 
 ### 1.4 (2014-04-15)
