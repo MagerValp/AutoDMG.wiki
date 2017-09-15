@@ -88,6 +88,10 @@ Download uncached updates before starting the build.
 
 Overwrite output image even if it exists.
 
+### -F {apfs,hfs}, --filesystem {apfs,hfs}
+
+The filesystem to use for 10.13+ images.
+
 
 ## `list`
 
