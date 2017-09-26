@@ -1,6 +1,6 @@
 ## Version History
 
-### 1.8 (in development)
+### 1.8 (2017-09-26)
 
 * Added 10.13 and APFS support.
 * Added APFS/HFS+ selection to the Advanced Options window.
