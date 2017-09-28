@@ -2,7 +2,7 @@
 
 ### 1.8.1 (in development)
 
-* Show a helpful error message when a [stub installer](FAQ#9-what-are-incomplete-installers) is used.
+* Show a helpful error message when an [incomplete installer](FAQ#9-what-are-incomplete-installers) is used.
 * Better error messages when image building fails.
 
 ### 1.8 (2017-09-26)
