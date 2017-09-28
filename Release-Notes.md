@@ -1,5 +1,10 @@
 ## Version History
 
+### 1.8.1 (in development)
+
+* Show a helpful error message when a stub installer is used.
+* Better error messages when image building fails.
+
 ### 1.8 (2017-09-26)
 
 * Added 10.13 and APFS support.
