@@ -35,3 +35,7 @@ AutoDMG builds a temporary, writeable disk image in the system temp folder befor
     $ TMPDIR=/path/to/big/drive/tmp/ /Applications/AutoDMG.app/Contents/MacOS/AutoDMG
 
 **Please note the trailing slash** when setting the `TMPDIR`!
+
+### 9. What are "incomplete" installers?
+
+Beginning with 10.13 High Sierra, when you download an installer from the App Store you may end up with a small "stub" installer, instead of the full 5 GB installer app. It doesn't contain the necessary installer resources needed to create a system image. Downloading on a computer or VM without a custom Software Update server configured, and on a network without a caching server, seems to increase the odds of getting a full installer.
