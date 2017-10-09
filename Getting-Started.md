@@ -8,7 +8,7 @@ AutoDMG's requirements are:
 
 * OS X 10.9 or newer.
 * An OS X installer from the App Store, e.g. "Install OS X Yosemite.app".
-* Additional packages need to be [suitable for deployment](Packages Suitable for Deployment).
+* Additional packages need to be [suitable for deployment](Packages-Suitable-for-Deployment).
 
 # Limitations
 
