@@ -4,6 +4,8 @@
 
 * Show a helpful error message when an [incomplete installer](FAQ#9-what-are-incomplete-installers) is used.
 * Better error messages when image building fails.
+* Fail but don't crash if a profile is bad.
+* Add App Transport Security exception for `cdn-apple.com`.
 
 ### 1.8 (2017-09-26)
 
