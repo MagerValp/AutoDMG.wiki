@@ -1,6 +1,6 @@
 ## Version History
 
-### 1.8.1 (in development)
+### 1.8.1 (2018-04-24)
 
 * Show a helpful error message when an [incomplete installer](FAQ#9-what-are-incomplete-installers) is used.
 * Better error messages when image building fails.
