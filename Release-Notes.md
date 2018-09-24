@@ -1,8 +1,8 @@
 ## Version History
 
-### 1.9 (in development)
+### 1.9 (2018-09-24)
 
-* Added 10.14 support.
+* Added 10.14 support. <br> ⚠️ To successfully build on Mojave the installer must be on an external volume, see issue [#222](//github.com/MagerValp/AutoDMG/issues/222).
 * Removed 10.10 and 10.11 support.
 * Removed HFS+ support for 10.14+.
 
