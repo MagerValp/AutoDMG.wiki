@@ -1,3 +1,7 @@
+### 0. Where should I put the Install MacOS app so that AutoDMG can use it?
+
+Due to a bug in Apple's installer [(#222)](//github.com/MagerValp/AutoDMG/issues/222) AutoDMG fails on Mojave if the MacOS installer app is on the system volume, such as in /Applications where it's placed by default. Put the installer app on an external volume such as a dmg or a USB stick, and then drag the app to AutoDMG as the source (not the dmg).
+
 ### 1. Can I build images for one OS while running another?
 
 No. Apple's installer does not work across OS versions. If you want to build a 10.9 image, AutoDMG needs to run on a 10.9 machine.
