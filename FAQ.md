@@ -1,10 +1,10 @@
-### 0. Where should I put the Install MacOS app so that AutoDMG can use it?
+### 0. Where should I put the Install macOS app so that AutoDMG can use it?
 
-Due to a bug in Apple's installer [(#222)](//github.com/MagerValp/AutoDMG/issues/222) AutoDMG fails on Mojave if the MacOS installer app is on the system volume, such as in /Applications where it's placed by default. Put the installer app on an external volume such as a dmg or a USB stick, and then drag the app to AutoDMG as the source (not the dmg).
+Due to a bug in Apple's installer [(#222)](//github.com/MagerValp/AutoDMG/issues/222) AutoDMG fails on Mojave or later if the macOS installer app is on the system volume, such as in /Applications where it's placed by default. Put the installer app on an external volume such as a USB stick or dmg (e.g., as created by [installinstallmacos.py](https://github.com/munki/macadmin-scripts/blob/master/installinstallmacos.py)), mount the drive/dmg, and then drag the app to AutoDMG as the source (not the dmg).
 
 ### 1. Can I build images for one OS while running another?
 
-No. Apple's installer does not work across OS versions. If you want to build a 10.9 image, AutoDMG needs to run on a 10.9 machine.
+No. Apple's installer does not work across OS versions. If you want to build a 10.14 image, AutoDMG needs to run on a 10.14 machine.
 
 ### 2. Can I build with an old point release and apply the combo update?
 
@@ -42,4 +42,4 @@ AutoDMG builds a temporary, writeable disk image in the system temp folder befor
 
 ### 9. What are "incomplete" installers?
 
-Beginning with 10.13 High Sierra, when you download an installer from the App Store you may end up with a small "stub" installer, instead of the full 5 GB installer app. It doesn't contain the necessary installer resources needed to create a system image. Downloading on a computer or VM without a custom Software Update server configured, and on a network without a caching server, seems to increase the odds of getting a full installer.
+Beginning with 10.13 High Sierra, when you download an installer from the App Store you may end up with a small "stub" installer, instead of the full 5 GB installer app. It doesn't contain the necessary installer resources needed to create a system image. Downloading on a computer or VM without a custom Software Update server configured, and on a network without a caching server, seems to increase the odds of getting a full installer. Alternatively, you can use [installinstallmacos.py](https://github.com/munki/macadmin-scripts/blob/master/installinstallmacos.py) to create a full installer in a disk image.
