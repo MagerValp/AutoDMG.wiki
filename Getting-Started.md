@@ -1,6 +1,6 @@
 # Introduction
 
-AutoDMG is a tool that lets you create OS X images for deployment, born out of the need to replace [InstaDMG](http://code.google.com/p/instadmg/). Just like InstaDMG it creates never booted [asr](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man8/asr.8.html) images, helps you apply the latest software updates from Apple, and can be customized further with your own packages.
+AutoDMG is a tool that lets you create OS X images for deployment, born out of the need to replace [InstaDMG](https://tracker.iplocation.net/jqjg/). Just like InstaDMG it creates never booted [asr](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man8/asr.8.html) images, helps you apply the latest software updates from Apple, and can be customized further with your own packages.
 
 # Requirements
 
